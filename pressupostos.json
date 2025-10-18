@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "titulo": "O mapa não é o território",
+    "descricao": "Nossa percepção do mundo é uma representação, não a realidade em si. Cada pessoa tem seu próprio mapa mental.",
+    "exemplo": "Você pode estar vendo a situação de uma forma diferente da de outras pessoas.",
+    "dica_pnl": "Tente imaginar como outra pessoa enxergaria o mesmo fato. Isso ajuda a ampliar sua visão."
+  },
+  {
+    "id": 2,
+    "titulo": "As pessoas respondem à sua experiência, não à realidade",
+    "descricao": "Reagimos às nossas percepções e interpretações, não diretamente aos fatos.",
+    "exemplo": "Você se sentiu mal porque interpretou o que aconteceu de um jeito negativo.",
+    "dica_pnl": "Pergunte a si mesmo: 'Será que há outra forma de entender essa situação?'"
+  },
+  {
+    "id": 3,
+    "titulo": "Todo comportamento tem uma intenção positiva",
+    "descricao": "Por trás de cada atitude existe uma tentativa de atender alguma necessidade.",
+    "exemplo": "Sua raiva pode estar tentando te proteger de algo que te faz mal.",
+    "dica_pnl": "Descubra o que sua emoção quer te mostrar. O que ela está tentando te proteger ou ensinar?"
+  },
+  {
+    "id": 4,
+    "titulo": "As pessoas fazem a melhor escolha que podem no momento",
+    "descricao": "Cada pessoa age com base no que sabe e sente no momento.",
+    "exemplo": "Você tomou a melhor decisão possível com o que sabia naquela hora.",
+    "dica_pnl": "Se perdoe por escolhas passadas. Hoje você já tem novas opções e aprendizados."
+  },
+  {
+    "id": 5,
+    "titulo": "Não existe fracasso, apenas feedback",
+    "descricao": "Erros são oportunidades de aprendizado e crescimento.",
+    "exemplo": "Mesmo que algo não tenha dado certo, você ganhou experiência.",
+    "dica_pnl": "Pergunte: ‘O que posso aprender com isso?’ e use a resposta para evoluir."
+  },
+  {
+    "id": 6,
+    "titulo": "O significado da comunicação é a resposta que se obtém",
+    "descricao": "A eficácia da comunicação depende do que o outro entende, não só do que é dito.",
+    "exemplo": "Se alguém não entendeu o que você quis dizer, talvez precise ajustar sua forma de explicar.",
+    "dica_pnl": "Observe como as pessoas reagem ao que você fala e ajuste sua comunicação."
+  },
+  {
+    "id": 7,
+    "titulo": "Nós já possuímos todos os recursos de que precisamos",
+    "descricao": "Cada pessoa tem dentro de si os recursos necessários para alcançar seus objetivos.",
+    "exemplo": "Mesmo que não perceba agora, você tem dentro de si o que precisa para superar isso.",
+    "dica_pnl": "Pense em um momento em que conseguiu algo difícil. Esse recurso ainda está em você."
+  },
+  {
+    "id": 8,
+    "titulo": "Mente e corpo formam um sistema",
+    "descricao": "Corpo e mente estão conectados e se influenciam mutuamente.",
+    "exemplo": "Seu corpo sente o que sua mente pensa, e o contrário também acontece.",
+    "dica_pnl": "Faça uma pausa, respire fundo e perceba como seu corpo reage ao que sente."
+  },
+  {
+    "id": 9,
+    "titulo": "Ter uma escolha é melhor do que não ter escolha",
+    "descricao": "Ter várias opções é mais benéfico do que ter poucas ou nenhuma.",
+    "exemplo": "Você sempre pode encontrar um novo jeito de lidar com essa situação.",
+    "dica_pnl": "Liste pelo menos duas formas diferentes de resolver seu problema."
+  },
+  {
+    "id": 10,
+    "titulo": "Se alguém já fez, você pode fazer",
+    "descricao": "Se algo é possível para uma pessoa, pode ser aprendido e replicado por outras.",
+    "exemplo": "Outras pessoas também conseguiram — e você pode aprender o mesmo caminho.",
+    "dica_pnl": "Busque inspiração em quem já alcançou o que você deseja e modele suas ações."
+  },
+  {
+    "id": 11,
+    "titulo": "Flexibilidade é poder",
+    "descricao": "Quem se adapta melhor às circunstâncias tem mais poder de influência.",
+    "exemplo": "Quando algo não sai como o esperado, mudar a estratégia ajuda mais do que insistir.",
+    "dica_pnl": "Observe o que não está funcionando e teste um novo jeito de agir."
+  },
+  {
+    "id": 12,
+    "titulo": "Se quiser compreender, aja",
+    "descricao": "A verdadeira compreensão vem da ação e da experiência.",
+    "exemplo": "Às vezes entender algo só é possível quando você experimenta na prática.",
+    "dica_pnl": "Dê um pequeno passo hoje. A ação traz clareza e aprendizado."
+  },
+  {
+    "id": 13,
+    "titulo": "É impossível não se comunicar",
+    "descricao": "Mesmo o silêncio e a expressão corporal comunicam algo.",
+    "exemplo": "Mesmo sem falar, seu olhar e postura dizem como você está.",
+    "dica_pnl": "Perceba o que você comunica sem palavras. Isso também é linguagem."
+  },
+  {
+    "id": 14,
+    "titulo": "Todas as ações têm um propósito",
+    "descricao": "Todo movimento tem um motivo ou uma intenção por trás.",
+    "exemplo": "Até as pequenas atitudes têm um sentido ou objetivo.",
+    "dica_pnl": "Pergunte-se: 'Por que estou fazendo isso?' Entender o propósito ajuda na clareza."
+  },
+  {
+    "id": 15,
+    "titulo": "A energia vai onde está a atenção",
+    "descricao": "Tudo aquilo em que focamos, se expande.",
+    "exemplo": "Quanto mais você pensa em algo, mais isso cresce em sua mente.",
+    "dica_pnl": "Escolha focar no que quer alcançar, não no que quer evitar."
+  },
+  {
+    "id": 16,
+    "titulo": "As pessoas funcionam perfeitamente",
+    "descricao": "Cada pessoa age de acordo com os programas mentais que aprendeu.",
+    "exemplo": "Você reage de um jeito porque aprendeu a se proteger assim.",
+    "dica_pnl": "Entenda seus padrões e lembre-se: você pode aprender novos comportamentos."
+  },
+  {
+    "id": 17,
+    "titulo": "Se quer resultados diferentes, faça diferente",
+    "descricao": "Usar as mesmas estratégias gera os mesmos resultados.",
+    "exemplo": "Para mudar algo na sua vida, é preciso tentar um novo caminho.",
+    "dica_pnl": "Mude um pequeno hábito hoje e observe o impacto."
+  },
+  {
+    "id": 18,
+    "titulo": "Todo comportamento é útil em algum contexto",
+    "descricao": "Mesmo comportamentos negativos podem ter utilidade em certas situações.",
+    "exemplo": "O medo, por exemplo, pode te proteger de riscos reais.",
+    "dica_pnl": "Pense: 'Em que situação esse comportamento poderia ser útil?'"
+  },
+  {
+    "id": 19,
+    "titulo": "A mente inconsciente equilibra a consciente",
+    "descricao": "Os recursos necessários para o equilíbrio da razão estão no inconsciente.",
+    "exemplo": "Mesmo sem perceber, sua mente trabalha para te proteger e equilibrar.",
+    "dica_pnl": "Confie nas pausas e no descanso. Sua mente também aprende quando relaxa."
+  },
+  {
+    "id": 20,
+    "titulo": "Modelar desempenho leva à excelência",
+    "descricao": "Aprender observando pessoas de sucesso acelera o próprio aprendizado.",
+    "exemplo": "Você pode se inspirar em quem já conseguiu o que quer alcançar.",
+    "dica_pnl": "Observe como alguém que admira age e tente aplicar algo semelhante."
+  },
+  {
+    "id": 21,
+    "titulo": "Processamos informações pelos sentidos",
+    "descricao": "Vivenciamos o mundo através da visão, audição, tato, olfato e paladar.",
+    "exemplo": "Suas sensações físicas influenciam como você percebe as coisas.",
+    "dica_pnl": "Preste atenção aos detalhes sensoria_"
+  }
+  ]
